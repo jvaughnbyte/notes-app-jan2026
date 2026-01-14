@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; 
+  background: #f4f4f4;
+}
+
+.note-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 350px;
+  padding: 2rem;
+  margin-top: 100px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.note-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+
+.note-box ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.note-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f1f1f1;
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+
+.note-text {
+  margin-right: 1rem;
+  flex: 1; 
+  word-break: break-word;
+  max-width: 50%;
+}
+
+.note-actions {
+  display: flex;
+  gap: 0.4rem;
+}
